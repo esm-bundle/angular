@@ -89,11 +89,11 @@ devDependencies:
     specifier: 4.2.2
     version: 4.2.2(prettier@3.10.3)
   release-it:
-    specifier: 21.2.0
-    version: 21.2.0
+    specifier: 21.3.0
+    version: 21.3.0
   release-it-plugin-esm-bundle:
     specifier: 3.0.0
-    version: 3.0.0(patch_hash=hbzjlhnwis6sjsbte32r5b7g5i)(release-it@21.2.0)
+    version: 3.0.0(patch_hash=hbzjlhnwis6sjsbte32r5b7g5i)(release-it@21.3.0)
   rimraf:
     specifier: 6.1.5
     version: 6.1.5
@@ -2922,17 +2922,17 @@ packages:
     resolution: {integrity: sha512-urBwgfrvVP/eAyXx4hluJivBKzuEbSQs9rKWCrCkbSxNv8mxPcUZKeuoF3Uy4mJl3Lwprp6yy5/39VWigZ4K6Q==}
     dev: true
 
-  /release-it-plugin-esm-bundle@3.0.0(patch_hash=hbzjlhnwis6sjsbte32r5b7g5i)(release-it@21.2.0):
+  /release-it-plugin-esm-bundle@3.0.0(patch_hash=hbzjlhnwis6sjsbte32r5b7g5i)(release-it@21.3.0):
     resolution: {integrity: sha512-3N85d6C37Dk1ArUazjOz4nwubOGZS6fL7QLG1Hr0ZXAz7CDLiBfEeq3VccHkT8U0Ho797gWDA2FY36kVDmmpHw==}
     peerDependencies:
       release-it: '>=15.0.0'
     dependencies:
-      release-it: 21.2.0
+      release-it: 21.3.0
     dev: true
     patched: true
 
-  /release-it@21.2.0:
-    resolution: {integrity: sha512-3VQ4bfHm89eG1dFtlfITE065w2VXysJ7dtMaYvrghV91nG+blpDHWSLx+lcAbY0eQ1pVwy9hRtbShNWhbTv4ow==}
+  /release-it@21.3.0:
+    resolution: {integrity: sha512-VxZgLND3X79Hdwpf7IOayKJJO7QYEAcxdFoi3cLeG5x3gLSf6V/wh8XGmg3TQp0eBsBI94uwNmp46svSHFl52g==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     hasBin: true
     dependencies:
